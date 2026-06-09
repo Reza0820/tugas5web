@@ -7,6 +7,7 @@
 </head>
 <body>
     <form>
+        <h1>Data Identitas Mahasiswa</h1>
         <div>
             <label>Nama</label> <br>
             <input name="nama" type="text" placeholder="Masukkan nama">
